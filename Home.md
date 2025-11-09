@@ -6,7 +6,7 @@ This project is a mobile assistant application which aims to support the users e
 
 ### Documents
 
-* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-Social-Emotional-Well-being-Assistant/wiki/Literature-Review)
+* [Literature & Related Work](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-Social-Emotional-Well-being-Assistant/wiki/Literature-&-Related-Work)
 
 ### Advisor
 
