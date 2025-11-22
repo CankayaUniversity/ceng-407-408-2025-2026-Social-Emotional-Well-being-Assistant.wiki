@@ -2,7 +2,7 @@
 
 ### Project Description
 
-This project is a mobile assistant application which aims to support the users emotional well-being and need for social interaction. The app tracks the user's daily mood, provides recommendations for events and social activities, and allows anonymous communication with people who share the same experiences. The AI-powered chatbot generates empathetic responses by analyzing the user's mood and recommends activities suiting the users mental state. It supports social well-being with modules like breathing exercises, support messages and volunteer activities.
+This project is a mobile assistant application which aims to support the user's emotional well-being and need for social interaction. The app tracks the user's daily mood, provides recommendations for events and social activities, and allows anonymous communication with people who share the same experiences. The AI-powered chatbot generates empathetic responses by analyzing the user's mood and recommends activities suiting the user's mental state. It supports social well-being with modules like breathing exercises, support messages and volunteer activities.
 
 ### Documents
 
