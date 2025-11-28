@@ -32,7 +32,7 @@
     * [3.4.4 Toxicity Detection](#344-toxicity-detection)
     * [3.4.5 Community Chat Topic Matching](#345-community-chat-topic-matching)
 * [4. Natural Language Processing (NLP)](#4-natural-language-processing-nlp)
-  * [4.1 What is NLP?](#41-what-is-nlp?)
+  * [4.1 What is NLP](#41-what-is-nlp)
   * [4.2 Core Tasks of NLP](#42-core-tasks-of-nlp)
     * [4.2.1 Tokenization](#421-tokenization)
     * [4.2.2 Part-of-Speech Tagging](#422-part-of-speech-(pos)-tagging)
