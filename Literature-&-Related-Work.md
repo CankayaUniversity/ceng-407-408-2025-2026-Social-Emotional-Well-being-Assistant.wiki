@@ -1,7 +1,7 @@
-#Contents
+# Contents
 
 * [Abstract](#abstract)
-* [1. Introduction](#1.-introduction)
+* [1. Introduction](#1-introduction)
 * [2. Mobile Application](#2.-mobile-application)
   * [2.1 What is Mobile Application Development?](#2.1-what-is-mobile-application-development?)
   * [2.2 Core Components of Mobile Development](#2.2-core-components-of-mobile-development)
