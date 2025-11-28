@@ -314,7 +314,7 @@ These examples demonstrate how anonymity increases openness and participation in
 # 7. Database
 ## 7.1 What is the Database?
 A database is a digital repository used to store, manage, and protect organized sets of data. It serves as a structured system where information is kept electronically and accessed efficiently. Typically, a database operates under the control of a database management system (DBMS), which handles data organization, retrieval, and security. When the stored data, the DBMS, and the applications that interact with them come together, they form what is known as a database system—often simply referred to as a database.[21]
-	## 7.2 Components of a Database System
+## 7.2 Components of a Database System
 Databases are made up of several essential components that work together to store, structure, and retrieve information efficiently. Each component plays a specific role in ensuring that data remains organized, secure, and easily accessible.
 ### 7.2.1 Data
 Data represents the actual content stored inside the database. This may include text, numbers, multimedia files, documents, or any other form of digital information. It is the core element that the entire database system is built to manage.
@@ -326,8 +326,8 @@ A DBMS is the software that oversees all interactions with the database. It hand
 Queries are commands—most commonly written in SQL—that allow users and applications to retrieve, update, insert, or delete data. Query processing is one of the most critical functionalities of a database system, as it enables meaningful interaction with the stored information.
 ### 7.2.5 Users
 Users include anyone or anything that interacts with the database system. This can range from administrators and developers to automated applications or services. Each user typically has defined roles and permissions to ensure proper control, security, and access management.[22]
-	## 7.3 Types of Databases
-		### 7.3.1 Hierarchical Databases
+## 7.3 Types of Databases
+### 7.3.1 Hierarchical Databases
 A hierarchical database stores data in a tree-like structure with parent–child relationships. Each child has only one parent.
 * IBM Information Management System (IMS) is an example of      Hierarchical Database.
 ### 7.3.2 Network Databases
