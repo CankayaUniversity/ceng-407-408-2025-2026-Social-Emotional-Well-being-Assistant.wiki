@@ -5,8 +5,8 @@
 * [2. Mobile Application](#2-mobile-application)
   * [2.1 What is Mobile Application Development?](#21-what-is-mobile-application-development)
   * [2.2 Core Components of Mobile Development](#22-core-components-of-mobile-development)
-    * [2.2.1 User Interface (UI) Design](#221-user-interface-(ui)-design)
-    * [2.2.2 User Experience (UX) Design](#222-user-experience-(ux)-design)
+    * [2.2.1 User Interface (UI) Design](#221-user-interface-ui-design)
+    * [2.2.2 User Experience (UX) Design](#222-user-experience-ux-design)
     * [2.2.3 Frontend Development](#223-frontend-development)
     * [2.2.4 Backend Integration](#224-backend-integration)
   * [2.3 Approaches to Mobile Development](#23-approaches-to-mobile-development)
@@ -58,9 +58,9 @@
     * [5.2.2 AI-Based Chatbots](#522-ai-based-chatbots)
     * [5.2.3 Hybrid Chatbots](#523-hybrid-chatbots)
   * [5.3 Core Components of a Chatbot System](#53-core-components-of-a-chatbot-system)
-    * [5.3.1 Natural Language Understanding (NLU)](#531-natural-language-understanding-(nlu))
-    * [5.3.2 Dialog Management](#532-dialog-management)
-    * [5.3.3 Natural Language Generation (NLG)](#533-natural-language-generation-(nlg))
+    * [5.3.1 Natural Language Understanding (NLU)](#531-natural-language-understanding-nlu)
+    * [5.3.2 Dialogue Management](#532-dialogue-management)
+    * [5.3.3 Natural Language Generation (NLG)](#533-natural-language-generation-nlg)
     * [5.3.4 Knowledge Base](#534-knowledge-base)
   * [5.4 Example Use Cases of Chatbots](#54-example-use-cases-of-chatbots)
   * [5.5 Importance of Chatbots in Our Project](#55-importance-of-chatbots-in-our-project)
@@ -243,11 +243,11 @@ A hybrid chatbot is a conversational AI system that combines rule-based logic wi
 ## 5.3 Core Components of a Chatbot System
 ### 5.3.1 Natural Language Understanding (NLU)
 Natural language understanding (NLU) is a branch of NLP dedicated to interpreting the meaning of spoken language by detecting patterns in unstructured verbal input. NLU enables chatbots to classify users’ intents and generate a response based on training data. [16]
-	### 5.3.2 Dialog Management
+### 5.3.2 Dialogue Management
 A dialog manager is the component responsible for the flow of the conversation between the user and the chatbot. It keeps a record of the interactions within one conversation to change its responses later if necessary. [16]
-	### 5.3.3 Natural Language Generation (NLG)
+### 5.3.3 Natural Language Generation (NLG)
 Natural language generation (NLG) refers to the method of converting structured data produced by machines into easily readable text for humans. [16]
-	### 5.3.4 Knowledge Base 
+### 5.3.4 Knowledge Base 
 A knowledge base is a library of information the chatbot relies on to fetch the data used to respond to users. [16]
 ## 5.4 Example Use Cases of Chatbots
 Chatbots can be used for different purposes in many different fields, such as:
