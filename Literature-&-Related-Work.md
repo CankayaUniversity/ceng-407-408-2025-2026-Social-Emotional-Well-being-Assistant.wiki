@@ -35,7 +35,7 @@
   * [4.1 What is NLP](#41-what-is-nlp)
   * [4.2 Core Tasks of NLP](#42-core-tasks-of-nlp)
     * [4.2.1 Tokenization](#421-tokenization)
-    * [4.2.2 Part-of-Speech Tagging](#422-part-of-speech-(pos)-tagging)
+    * [4.2.2 Part-of-Speech Tagging](#422-part-of-speech-tagging)
     * [4.2.3 Named Entity Recognition (NER)](#423-named-entity-recognition-(ner))
     * [4.2.4 Text Classification](#424-text-classification)
     * [4.2.5 Text Generation](#425-text-generation)
