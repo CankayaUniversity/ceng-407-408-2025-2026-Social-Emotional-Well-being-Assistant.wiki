@@ -82,7 +82,7 @@
     * [6.5.6 Integration With Personal Chatbot and Recommendation System](#656-integration-with-personal-chatbot-and-recommendation-system)
   * [6.6 Example Use Cases](#66-example-use-cases)
 * [7. Database](#7-database)
-  * [7.1 What is the Database?](#7-1-what-is-the-database?)
+  * [7.1 What is the Database ?](#7-1-what-is-the-database-?)
   * [7.2 Components of a Database System](#7-2-components-of-a-database-system)
     * [7.2.1 Data](#721-data)
     * [7.2.2 Schema](#722-schema)
