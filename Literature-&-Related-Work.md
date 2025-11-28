@@ -83,7 +83,7 @@
   * [6.6 Example Use Cases](#66-example-use-cases)
 * [7. Database](#7-database)
   * [7.1 What is the Database?](#71-what-is-the-database?)
-  * [7.2 Components of a Database System](#7.2-components-of-a-database-system)
+  * [7.2 Components of a Database System](#72-components-of-a-database-system)
     * [7.2.1 Data](#721-data)
     * [7.2.2 Schema](#722-schema)
     * [7.2.3 Database Management System (DBMS)](#723-database-management-system-dbms)
