@@ -39,6 +39,14 @@ profile.
 
 Through this approach, the module encourages regular interaction with the system, supports habit formation, and promotes sustained user engagement and motivation over time.
 
+# 10. Trigger Detection Module
+
+The Trigger Detection Module is responsible for detecting emotionally risky or potentially harmful user expressions within the system. It analyzes messages from community, and private chats and Mood Calendar and Emotion Analysis Module using NLP-based risk classification methods. In addition to real-time message analysis, the module also considers previously identified user triggers derived from historical data, such as prolonged stress patterns, recurring emotional states, or sensitivity to specific environments or content types.
+
+Each message is assigned a risk level (low, medium, or high). When a risky expression is detected, the system adapts its response strategy accordingly. Low and medium risk situations result in more empathetic and supportive responses from the Personal Chatbot, while high-risk cases activate intervention mechanisms that may include offering support resources or coping suggestions, subject to user consent.
+
+In community environments, the module supports moderation by enabling warnings, message blocking, or temporary restrictions when required to protect other users. With user consent, repeated high-risk situations may also trigger a signal to the Notification System to send notifications to a trusted contact, ensuring user safety while maintaining privacy and user control.
+
 
 ## References
 
