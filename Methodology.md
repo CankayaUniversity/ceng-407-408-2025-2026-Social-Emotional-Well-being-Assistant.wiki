@@ -39,7 +39,7 @@ profile.
 
 Through this approach, the module encourages regular interaction with the system, supports habit formation, and promotes sustained user engagement and motivation over time.
 
-# 10. Trigger Detection Module
+## 10. Trigger Detection Module
 
 The Trigger Detection Module is responsible for detecting emotionally risky or potentially harmful user expressions within the system. It analyzes messages from community, and private chats and Mood Calendar and Emotion Analysis Module using NLP-based risk classification methods. In addition to real-time message analysis, the module also considers previously identified user triggers derived from historical data, such as prolonged stress patterns, recurring emotional states, or sensitivity to specific environments or content types.
 
