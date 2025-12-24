@@ -13,6 +13,8 @@ Module](#7-mood-calendar-and-emotion-analysis-module)
 * [References](#References)
 
 
+# 1. Introduction
+Our project presents a Social and Emotional Well-being Assistant designed to support users’ emotional awareness, social connection, and daily well-being through a modular and user-centered architecture. The Personal Chatbot serves as the primary interaction interface by providing empathetic and adaptive conversations, while the Community Chat and Private Chat modules enable safe group-based and one-to-one anonymous communication. Personalized support is enhanced through the Activity Recommendation Engine, which suggests suitable activities based on user mood and context, and the Mood Calendar and Emotion Analysis Module, which continuously analyzes emotional states and long-term mood patterns. The Notification System ensures timely reminders and safety-related alerts, whereas the Gamification Strategy promotes sustained engagement through non-competitive rewards. Finally, the Trigger Detection Module monitors emotionally risky expressions and coordinates appropriate supportive or preventive actions, ensuring user safety while respecting privacy and autonomy.
 
 
 
