@@ -13,7 +13,7 @@ Module](#7-mood-calendar-and-emotion-analysis-module)
 * [References](#References)
 
 
-# 1. Introduction
+## 1. Introduction
 Our project presents a Social and Emotional Well-being Assistant designed to support users’ emotional awareness, social connection, and daily well-being through a modular and user-centered architecture. The Personal Chatbot serves as the primary interaction interface by providing empathetic and adaptive conversations, while the Community Chat and Private Chat modules enable safe group-based and one-to-one anonymous communication. Personalized support is enhanced through the Activity Recommendation Engine, which suggests suitable activities based on user mood and context, and the Mood Calendar and Emotion Analysis Module, which continuously analyzes emotional states and long-term mood patterns. The Notification System ensures timely reminders and safety-related alerts, whereas the Gamification Strategy promotes sustained engagement through non-competitive rewards. Finally, the Trigger Detection Module monitors emotionally risky expressions and coordinates appropriate supportive or preventive actions, ensuring user safety while respecting privacy and autonomy.
 
 
@@ -29,6 +29,16 @@ The primary inputs of this module are free-text user messages and basic profile 
 The chatbot follows a hybrid dialogue management approach, where Large Language Models (LLMs) are intended to be used for natural language response generation, while rule-based control mechanisms ensure safe and consistent behavior during conversations. Emotional context information required for response adaptation is obtained through interaction with the Mood Calendar and Emotion Analysis Module.
 
 The main outputs of the Personal Chatbot are emotionally appropriate textual responses and optional activity-related suggestions by interacting with the Activity Recommendation Module. In cases where negative emotional signals are identified, the chatbot adjusts its response tone to provide more supportive feedback and may interact with the Trigger Detection Module when necessary.
+
+## 9. Gamification Strategy
+
+The Gamification Strategy Module is designed to increase user engagement and support consistent system usage through simple reward-based mechanisms. It focuses on reinforcing positive user behaviors related to emotional awareness, social interaction, and platform usage while providing motivation for continued participation.
+
+Users earn badges by completing predefined actions such as regular mood entry or active participation in community chats. These badges reflect individual progress rather than competition and are displayed on the user 
+profile.
+
+Through this approach, the module encourages regular interaction with the system, supports habit formation, and promotes sustained user engagement and motivation over time.
+
 
 ## References
 
