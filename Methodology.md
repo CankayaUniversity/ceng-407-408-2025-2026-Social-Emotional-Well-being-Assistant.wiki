@@ -11,3 +11,28 @@ Module](#7-mood-calendar-and-emotion-analysis-module)
 * [9. Gamification Strategy](#9-gamification-strategy)
 * [10. Trigger Detection Module](#10-trigger-detection-module)
 * [References](#References)
+
+
+
+
+
+
+
+## 3. Personal Chatbot
+
+The Personal Chatbot is the main user interaction module of the Social and Emotional Well-being Assistant system. It enables users to communicate through free-text conversations and provides emotionally aware responses based on the user’s expressed feelings and interaction history. The chatbot is designed using Natural Language Processing (NLP) and Machine Learning (ML) techniques to support adaptive and empathetic dialogue generation [1][2].
+
+The primary inputs of this module are free-text user messages and basic profile information collected during initial use, such as age, city, interests, preferred topics, and language. User messages are preprocessed through standard text normalization steps, including tokenization and noise removal, to prepare them for analysis and response generation.
+
+The chatbot follows a hybrid dialogue management approach, where Large Language Models (LLMs) are intended to be used for natural language response generation, while rule-based control mechanisms ensure safe and consistent behavior during conversations. Emotional context information required for response adaptation is obtained through interaction with the Mood Calendar and Emotion Analysis Module.
+
+The main outputs of the Personal Chatbot are emotionally appropriate textual responses and optional activity-related suggestions by interacting with the Activity Recommendation Module. In cases where negative emotional signals are identified, the chatbot adjusts its response tone to provide more supportive feedback and may interact with the Trigger Detection Module when necessary.
+
+## References
+
+[1] Jurafsky, D., & Martin, J. H. (2023). *Speech and Language Processing* (3rd ed.).  
+https://web.stanford.edu/~jurafsky/slp3/
+
+[2] Devlin, J., Chang, M. W., Lee, K., & Toutanova, K. (2019).  
+*BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding*.  
+https://arxiv.org/abs/1810.04805
