@@ -2,7 +2,7 @@
 * [1. Introduction](#1-introduction)
 * [2. System Architecture Overview](#2-system-architecture-overview)
 * [3. Personal Chatbot](#3-personal-chatbot)
-* [4. Community Chatbot](#4-community-chatbot)
+* [4. Community Chat](#4-community-chat)
 * [5. Private Chat](#5-private-chat)
 * [6. Activity Recommendation Engine](#6-activity-recommendation-engine)
 * [7. Mood Calendar and Emotion Analysis
@@ -29,6 +29,16 @@ The primary inputs of this module are free-text user messages and basic profile 
 The chatbot follows a hybrid dialogue management approach, where Large Language Models (LLMs) are intended to be used for natural language response generation, while rule-based control mechanisms ensure safe and consistent behavior during conversations. Emotional context information required for response adaptation is obtained through interaction with the Mood Calendar and Emotion Analysis Module.
 
 The main outputs of the Personal Chatbot are emotionally appropriate textual responses and optional activity-related suggestions by interacting with the Activity Recommendation Module. In cases where negative emotional signals are identified, the chatbot adjusts its response tone to provide more supportive feedback and may interact with the Trigger Detection Module when necessary.
+
+
+# 4. Community Chat
+One of the key modules of our system, the community chat allows us to bring together individuals who have similar traumas, issues or experiences by using separate chatrooms for each topic.
+
+To ensure effective and appropriate categorization, the system utilizes both user inputs and predefined datasets. Users are asked the topic they wish to discuss. The system then compares this input with existing chatroom topics by employing similarity scoring techniques. If no matching topic is found or if a matching chatroom is already full, the system dynamically creates a new chatroom labeled with the relevant topic and directs the user to this room. If a suitable chatroom exists and has sufficient capacity, the user is routed to the existing chatroom. Each time they enter a chatroom, the users are asked to provide a nickname (with a randomizer option if they prefer not to enter one).
+
+Chatrooms are programmed to be cleared every 24 hours to minimize data persistence and enhance user safety. Content moderation mechanisms continuously monitor the messages to prevent inappropriate conversations between users and they also send signals to the Trigger Detection Module along with the message if extreme or sudden negative emotions are detected from a user.
+
+Additionally, the chatbot collects poll-based inputs from active users to determine suitable time slots for group therapy sessions. Once scheduled, these events are saved into the user’s personal calendar and are also linked to Notification System Module, which generates reminders as the time approaches.
 
 ## 9. Gamification Strategy
 
