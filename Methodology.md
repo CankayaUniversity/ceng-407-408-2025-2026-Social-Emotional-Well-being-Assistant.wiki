@@ -4,7 +4,7 @@
 * [3. Personal Chatbot](#3-personal-chatbot)
 * [4. Community Chat](#4-community-chat)
 * [5. Private Chat](#5-private-chat)
-* [6. Activity Recommendation Engine](#6-activity-recommendation-engine)
+* [6. Activity Recommendation Module](#6-activity-recommendation-module)
 * [7. Mood Calendar and Emotion Analysis
 Module](#7-mood-calendar-and-emotion-analysis-module)
 * [8. Notification System](#8-notification-system)
