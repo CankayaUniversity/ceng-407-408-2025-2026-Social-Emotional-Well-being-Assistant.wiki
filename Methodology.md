@@ -17,7 +17,16 @@ Module](#7-mood-calendar-and-emotion-analysis-module)
 Our project presents a Social and Emotional Well-being Assistant designed to support users’ emotional awareness, social connection, and daily well-being through a modular and user-centered architecture. The Personal Chatbot serves as the primary interaction interface by providing empathetic and adaptive conversations, while the Community Chat and Private Chat modules enable safe group-based and one-to-one anonymous communication. Personalized support is enhanced through the Activity Recommendation Engine, which suggests suitable activities based on user mood and context, and the Mood Calendar and Emotion Analysis Module, which continuously analyzes emotional states and long-term mood patterns. The Notification System ensures timely reminders and safety-related alerts, whereas the Gamification Strategy promotes sustained engagement through non-competitive rewards. Finally, the Trigger Detection Module monitors emotionally risky expressions and coordinates appropriate supportive or preventive actions, ensuring user safety while respecting privacy and autonomy.
 
 
-
+# 2. System Architecture Overview
+Our system has a modular architecture that works with the goal of generating empathetic responses and other recommendations by processing natural language input (messages) received from the user. The system consists of eight main modules:
+* Personal Chatbot
+* Community Chat
+* Private Chat
+* Activity Recommendation Engine
+* Mood Calendar and Emotion Analysis Module
+* Notification System
+* Gamification Strategy
+* Trigger Detection Module
 
 
 # 3. Personal Chatbot
@@ -40,6 +49,13 @@ Chatrooms are programmed to be cleared every 24 hours to minimize data persisten
 
 Additionally, the chatbot collects poll-based inputs from active users to determine suitable time slots for group therapy sessions. Once scheduled, these events are saved into the user’s personal calendar and are also linked to Notification System Module, which generates reminders as the time approaches.
 
+
+# 7. Mood Calendar and Emotion Analysis Module
+The Mood Calendar and Emotion Analysis Module is responsible for analyzing and tracking the user's mood. The user is asked to input a “day's mood” at the end of the day. This data is stored in a database where it can then populate the color coded mood calendar. These will be used to derive patterns of mood states over a longer period of time (e.g. Usually sad on Mondays).
+Besides the ‘daily mood’ the user's chats with the personal chatbot are also analyzed throughout the day via an NLP model to detect emotions and find their mood in real time. The model filters our low importance messages that don’t carry useful information (e.g. “yes”, “no”, “I agree”, etc.). The analyzed emotion labels are then outputted and stored.
+Negative moods send signals to the personal chatbot to adjust its tone to be more supportive and empathetic. Extreme or sudden negative emotions, possibly dangerous messages, etc. send a signal to the Trigger Detection Module along with the message so it can be analyzed there.
+
+
 # 9. Gamification Strategy
 
 The Gamification Strategy Module is designed to increase user engagement and support consistent system usage through simple reward-based mechanisms. It focuses on reinforcing positive user behaviors related to emotional awareness, social interaction, and platform usage while providing motivation for continued participation.
@@ -48,6 +64,7 @@ Users earn badges by completing predefined actions such as regular mood entry or
 profile.
 
 Through this approach, the module encourages regular interaction with the system, supports habit formation, and promotes sustained user engagement and motivation over time.
+
 
 # 10. Trigger Detection Module
 
