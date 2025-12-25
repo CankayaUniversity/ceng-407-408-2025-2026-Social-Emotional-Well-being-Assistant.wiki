@@ -49,6 +49,16 @@ Chatrooms are programmed to be cleared every 24 hours to minimize data persisten
 
 Additionally, the chatbot collects poll-based inputs from active users to determine suitable time slots for group therapy sessions. Once scheduled, these events are saved into the user’s personal calendar and are also linked to Notification System Module, which generates reminders as the time approaches.
 
+# 5. Private Chat
+
+The Private Chat module is designed to enable more focused one-to-one communication between users who meet within community chatrooms. This feature supports deeper personal interaction while maintaining anonymity .
+
+The Private Chat receives a private conversation as an input. A user sends a private chat request to another participant within the community chat. The system forwards this request to the recipient without revealing any personal or identifying information beyond the selected anonymous nickname. A private chat session is established as an output only if the recipient explicitly accepts the request, ensuring mutual consent.
+
+Once accepted, the system dynamically creates a temporary, isolated chatroom accessible only to the two participants. All interactions within this room display user-defined anonymous nicknames . The private chat remains active as long as at least one user is present. If either participant chooses to leave, the session is automatically terminated and the chatroom is permanently closed to prevent data persistence.
+
+Throughout the private chat session, Trigger Detection Module will be active to identify potentially harmful and risky user expressions.
+
 
 # 7. Mood Calendar and Emotion Analysis Module
 The Mood Calendar and Emotion Analysis Module is responsible for analyzing and tracking the user's mood. The user is asked to input a “day's mood” at the end of the day. This data is stored in a database where it can then populate the color coded mood calendar. These will be used to derive patterns of mood states over a longer period of time (e.g. Usually sad on Mondays).
@@ -56,6 +66,18 @@ The Mood Calendar and Emotion Analysis Module is responsible for analyzing and t
 Besides the ‘daily mood’ the user's chats with the personal chatbot are also analyzed throughout the day via an NLP model to detect emotions and find their mood in real time. The model filters our low importance messages that don’t carry useful information (e.g. “yes”, “no”, “I agree”, etc.). The analyzed emotion labels are then outputted and stored.
 
 Negative moods send signals to the personal chatbot to adjust its tone to be more supportive and empathetic. Extreme or sudden negative emotions, possibly dangerous messages, etc. send a signal to the Trigger Detection Module along with the message so it can be analyzed there.
+
+
+# 8. Notification System
+
+The Notification System Module helps users stay organized, motivated, and supported by sending timely and meaningful notifications. The system works in two main parts: calendar reminders and trusted contact notifications.
+
+When a user inputs an activity, the system saves the activity’s date and time in the user’s calendar. The Notification System Module receives the input from the calendar then outputs notification messages to the user at fixed times, such as one week, three days, and one day before the activity. These reminders help users remember their plans and prepare in advance. Once the activity time has passed, the system stops sending reminders.
+Past activities are not deleted from the calendar. Notification System Module receives them as inputs and outputs friendly and motivational messages, such as reminders of activities user completed in the past. This helps create a sense of continuity and positive reflection.
+
+The system also includes an optional trusted contact notification feature. During setup, Personal Chatbot inputs from the user to choose a person to be informed in difficult situations. If the Trigger Detection Module notices repeated risky or concerning messages, the Personal Chatbot first asks the user for permission. If the user agrees, the Notification System inputs trusted contact information from the database and outputs a short notification message  to the trusted contact. This message does not include private details and only serves as a general support alert.
+
+Users can turn this feature on or off at any time. Overall, the Notification System provides helpful reminders and safety-focused alerts while respecting user privacy and control.
 
 
 # 9. Gamification Strategy
