@@ -52,7 +52,9 @@ Additionally, the chatbot collects poll-based inputs from active users to determ
 
 # 7. Mood Calendar and Emotion Analysis Module
 The Mood Calendar and Emotion Analysis Module is responsible for analyzing and tracking the user's mood. The user is asked to input a “day's mood” at the end of the day. This data is stored in a database where it can then populate the color coded mood calendar. These will be used to derive patterns of mood states over a longer period of time (e.g. Usually sad on Mondays).
+
 Besides the ‘daily mood’ the user's chats with the personal chatbot are also analyzed throughout the day via an NLP model to detect emotions and find their mood in real time. The model filters our low importance messages that don’t carry useful information (e.g. “yes”, “no”, “I agree”, etc.). The analyzed emotion labels are then outputted and stored.
+
 Negative moods send signals to the personal chatbot to adjust its tone to be more supportive and empathetic. Extreme or sudden negative emotions, possibly dangerous messages, etc. send a signal to the Trigger Detection Module along with the message so it can be analyzed there.
 
 
