@@ -60,6 +60,11 @@ Once accepted, the system dynamically creates a temporary, isolated chatroom acc
 Throughout the private chat session, Trigger Detection Module will be active to identify potentially harmful and risky user expressions.
 
 
+# 6. Activity Recommendation Module
+The Activity Recommendation Module is a suggestion system designed to provide recommendations based on the user's current mood or an activity they might want to do in the future. This module’s primary input is the user’s messages. When a user requests an activity suggestion, the personal chatbot first asks the user if they have a specific activity idea; if they do, the chatbot recommends the user the compatible activities for them. If not, it offers several types of activities to understand what kind of activity they would like to do: a planned social event like going to the theater or an exhibition, or something that can be done at the moment, such as watching a movie, reading a book, meditating, etc. 
+This component interacts with the Mood Calendar and Emotion Analysis Module, utilizing the user's tracked energy and emotional states as data inputs to filter for the most suitable activities. If the user wants an activity that is to be done at the moment, the system matches their current mood against content databases to find the right activity. If a future activity plan is requested, suitable events are offered using the mood calendar and other known information about the person, taking into account the budget, availability, number and type of people who will be present. It then outputs a list of options with short information about the events. After the user picks one, the system either provides a direct link or adds the event to the calendar and a confirmation message is sent to the user’s side using the Notification System Module. 
+
+
 # 7. Mood Calendar and Emotion Analysis Module
 The Mood Calendar and Emotion Analysis Module is responsible for analyzing and tracking the user's mood. The user is asked to input a “day's mood” at the end of the day. This data is stored in a database where it can then populate the color coded mood calendar. These will be used to derive patterns of mood states over a longer period of time (e.g. Usually sad on Mondays).
 
