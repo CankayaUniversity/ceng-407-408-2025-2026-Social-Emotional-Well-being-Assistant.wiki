@@ -45,7 +45,7 @@ The Personal Chatbot is the main user interaction module of the Social and Emoti
 
 The primary inputs of this module are free-text user messages and basic profile information collected during initial use, such as age, city, interests, preferred topics, and language. User messages are preprocessed through standard text normalization steps, including tokenization and noise removal, to prepare them for analysis and response generation.
 
-The chatbot follows a hybrid dialogue management approach, where Large Language Models (LLMs) are intended to be used for natural language response generation, while rule-based control mechanisms ensure safe and consistent behavior during conversations. Emotional context information required for response adaptation is obtained through interaction with the Mood Calendar and Emotion Analysis Module.
+The chatbot follows a hybrid dialogue management approach combining Gemini Generative AI API (for now, Gemini 2.5 Flash LLM) for natural language response generation with rule-based control mechanisms that ensure safe and consistent behavior during conversations. Emotional context information required for response adaptation is obtained through interaction with the Mood Calendar and Emotion Analysis Module.
 
 The main outputs of the Personal Chatbot are emotionally appropriate textual responses and optional activity-related suggestions by interacting with the Activity Recommendation Module. In cases where negative emotional signals are identified, the chatbot adjusts its response tone to provide more supportive feedback and may interact with the Trigger Detection Module when necessary.
 
