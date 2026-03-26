@@ -2,15 +2,16 @@
 
 1. [Introduction](#1-introduction)
 2. [System Architecture Overview](#2-system-architecture-overview)
-3. [Personal Chatbot](#3-personal-chatbot)
-4. [Community Chat](#4-community-chat)
-5. [Private Chat](#5-private-chat)
-6. [Activity Recommendation Module](#6-activity-recommendation-module)
-7. [Mood Calendar and Emotion Analysis Module](#7-mood-calendar-and-emotion-analysis-module)
-8. [Notification System](#8-notification-system)
-9. [Gamification Strategy](#9-gamification-strategy)
-10. [Trigger Detection Module](#10-trigger-detection-module)
-11. [References](#references)
+3. [App Module](#3-app-module)
+4. [Personal Chatbot](#4-personal-chatbot)
+5. [Community Chat](#5-community-chat)
+6. [Private Chat](#6-private-chat)
+7. [Activity Recommendation Module](#7-activity-recommendation-module)
+8. [Mood Calendar and Emotion Analysis Module](#8-mood-calendar-and-emotion-analysis-module)
+9. [Notification System](#9-notification-system)
+10. [Gamification Strategy](#10-gamification-strategy)
+11. [Trigger Detection Module](#11-trigger-detection-module)
+12. [References](#references)
 
 
 
@@ -21,7 +22,7 @@ Our project presents a Social and Emotional Well-being Assistant designed to sup
 
 # 2. System Architecture Overview
 Our system has a modular architecture that works with the goal of generating empathetic responses and other recommendations by processing natural language input (messages) received from the user. The system consists of eight main modules:
-*App Module
+* App Module
 * Personal Chatbot
 * Community Chat
 * Private Chat
@@ -31,8 +32,9 @@ Our system has a modular architecture that works with the goal of generating emp
 * Gamification Strategy
 * Trigger Detection Module
 
+# 3. App Module
 
-# 3. Personal Chatbot
+# 4. Personal Chatbot
 
 The Personal Chatbot is the main user interaction module of the Social and Emotional Well-being Assistant system. It enables users to communicate through free-text conversations and provides emotionally aware responses based on the user’s expressed feelings and interaction history. The chatbot is designed using Natural Language Processing (NLP) and Machine Learning (ML) techniques to support adaptive and empathetic dialogue generation [1][2].
 
@@ -43,7 +45,7 @@ The chatbot follows a hybrid dialogue management approach, where Large Language 
 The main outputs of the Personal Chatbot are emotionally appropriate textual responses and optional activity-related suggestions by interacting with the Activity Recommendation Module. In cases where negative emotional signals are identified, the chatbot adjusts its response tone to provide more supportive feedback and may interact with the Trigger Detection Module when necessary.
 
 
-# 4. Community Chat
+# 5. Community Chat
 One of the key modules of our system, the community chat allows us to bring together individuals who have similar traumas, issues or experiences by using separate chatrooms for each topic.
 
 To ensure effective and appropriate categorization, the system utilizes both user inputs and predefined datasets. Users are asked the topic they wish to discuss. The system then compares this input with existing chatroom topics by employing similarity scoring techniques. If no matching topic is found or if a matching chatroom is already full, the system dynamically creates a new chatroom labeled with the relevant topic and directs the user to this room. If a suitable chatroom exists and has sufficient capacity, the user is routed to the existing chatroom. Each time they enter a chatroom, the users are asked to provide a nickname (with a randomizer option if they prefer not to enter one).
@@ -52,7 +54,7 @@ Chatrooms are programmed to be cleared every 24 hours to minimize data persisten
 
 Additionally, the chatbot collects poll-based inputs from active users to determine suitable time slots for group therapy sessions. Once scheduled, these events are saved into the user’s personal calendar and are also linked to Notification System Module, which generates reminders as the time approaches.
 
-# 5. Private Chat
+# 6. Private Chat
 
 The Private Chat module is designed to enable more focused one-to-one communication between users who meet within community chatrooms. This feature supports deeper personal interaction while maintaining anonymity .
 
@@ -63,13 +65,13 @@ Once accepted, the system dynamically creates a temporary, isolated chatroom acc
 Throughout the private chat session, Trigger Detection Module will be active to identify potentially harmful and risky user expressions.
 
 
-# 6. Activity Recommendation Module
+# 7. Activity Recommendation Module
 The Activity Recommendation Module is a suggestion system designed to provide recommendations based on the user's current mood or an activity they might want to do in the future. This module’s primary input is the user’s messages. When a user requests an activity suggestion, the personal chatbot first asks the user if they have a specific activity idea; if they do, the chatbot recommends the user the compatible activities for them. If not, it offers several types of activities to understand what kind of activity they would like to do: a planned social event like going to the theater or an exhibition, or something that can be done at the moment, such as watching a movie, reading a book, meditating, etc.
 
 This component interacts with the Mood Calendar and Emotion Analysis Module, utilizing the user's tracked energy and emotional states as data inputs to filter for the most suitable activities. If the user wants an activity that is to be done at the moment, the system matches their current mood against content databases to find the right activity. If a future activity plan is requested, suitable events are offered using the mood calendar and other known information about the person, taking into account the budget, availability, number and type of people who will be present. It then outputs a list of options with short information about the events. After the user picks one, the system either provides a direct link or adds the event to the calendar and a confirmation message is sent to the user’s side using the Notification System Module. 
 
 
-# 7. Mood Calendar and Emotion Analysis Module
+# 8. Mood Calendar and Emotion Analysis Module
 The Mood Calendar and Emotion Analysis Module is responsible for analyzing and tracking the user's mood. The user is asked to input a “day's mood” at the end of the day. This data is stored in a database where it can then populate the color coded mood calendar. These will be used to derive patterns of mood states over a longer period of time (e.g. Usually sad on Mondays).
 
 Besides the ‘daily mood’ the user's chats with the personal chatbot are also analyzed throughout the day via an NLP model to detect emotions and find their mood in real time. The model filters our low importance messages that don’t carry useful information (e.g. “yes”, “no”, “I agree”, etc.). The analyzed emotion labels are then outputted and stored.
@@ -77,7 +79,7 @@ Besides the ‘daily mood’ the user's chats with the personal chatbot are also
 Negative moods send signals to the personal chatbot to adjust its tone to be more supportive and empathetic. Extreme or sudden negative emotions, possibly dangerous messages, etc. send a signal to the Trigger Detection Module along with the message so it can be analyzed there.
 
 
-# 8. Notification System
+# 9. Notification System
 
 The Notification System Module helps users stay organized, motivated, and supported by sending timely and meaningful notifications. The system works in two main parts: calendar reminders and trusted contact notifications.
 
@@ -89,7 +91,7 @@ The system also includes an optional trusted contact notification feature. Durin
 Users can turn this feature on or off at any time. Overall, the Notification System provides helpful reminders and safety-focused alerts while respecting user privacy and control.
 
 
-# 9. Gamification Strategy
+# 10. Gamification Strategy
 
 The Gamification Strategy Module is designed to increase user engagement and support consistent system usage through simple reward-based mechanisms. It focuses on reinforcing positive user behaviors related to emotional awareness, social interaction, and platform usage while providing motivation for continued participation.
 
@@ -99,7 +101,7 @@ profile.
 Through this approach, the module encourages regular interaction with the system, supports habit formation, and promotes sustained user engagement and motivation over time.
 
 
-# 10. Trigger Detection Module
+# 11. Trigger Detection Module
 
 The Trigger Detection Module is responsible for detecting emotionally risky or potentially harmful user expressions within the system. It analyzes messages from community, and private chats and Mood Calendar and Emotion Analysis Module using NLP-based risk classification methods. In addition to real-time message analysis, the module also considers previously identified user triggers derived from historical data, such as prolonged stress patterns, recurring emotional states, or sensitivity to specific environments or content types.
 
