@@ -1,16 +1,17 @@
-# Contents
-* [1. Introduction](#1-introduction)
-* [2. System Architecture Overview](#2-system-architecture-overview)
-* [3. Personal Chatbot](#3-personal-chatbot)
-* [4. Community Chat](#4-community-chat)
-* [5. Private Chat](#5-private-chat)
-* [6. Activity Recommendation Module](#6-activity-recommendation-module)
-* [7. Mood Calendar and Emotion Analysis
-Module](#7-mood-calendar-and-emotion-analysis-module)
-* [8. Notification System](#8-notification-system)
-* [9. Gamification Strategy](#9-gamification-strategy)
-* [10. Trigger Detection Module](#10-trigger-detection-module)
-* [References](#References)
+#Contents
+[1. Introduction](#1-introduction)
+[2. System Architecture Overview](#2-system-architecture-overview)
+[3. App Module](#3-app-module)
+[4. Personal Chatbot](#4-personal-chatbot)
+[5. Community Chatbot](#5-community-chatbot)
+[6. Private Chat](#6-private-chat)
+[7. Activity Recommendation Engine](#7-activity-recommendation-engine)
+[8. Mood Calendar and Emotion Analysis Module](#8-mood-calendar-and-emotion-analysis-module)
+[9. Notification System](#9-notification-system)
+[10. Gamification Strategy](#10-gamification-strategy)
+[11. Trigger Detection Module](#11-trigger-detection-module)
+[References](#References)
+
 
 
 # 1. Introduction
