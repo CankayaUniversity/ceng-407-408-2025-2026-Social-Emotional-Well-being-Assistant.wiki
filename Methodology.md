@@ -77,11 +77,10 @@ This component interacts with the Mood Calendar and Emotion Analysis Module, uti
 
 
 # 8. Mood Calendar and Emotion Analysis Module
-The Mood Calendar and Emotion Analysis Module is responsible for analyzing and tracking the user's mood. The user is asked to input a “day's mood” at the end of the day. This data is stored in a database where it can then populate the color coded mood calendar. These will be used to derive patterns of mood states over a longer period of time (e.g. Usually sad on Mondays).
+The Mood Calendar and Emotion Analysis Module is designed to track, analyze, and visualize the user's emotional state through a combination of manual inputs and real-time monitoring. At the end of each day, users are asked to input their mood, with the option to specify its intensity, add relevant tags, and write short notes about their day. This data is stored in a database and visualized through a color-coded calendar, enabling users to review past records, track emotional changes over time, and access weekly and monthly summaries, day-based distributions, and streak information.
+In addition to daily mood entries, the user's conversations with the personal chatbot throughout the day are analyzed via a Natural Language Processing (NLP) pipeline to detect real-time emotional states. The system first filters out low-importance messages that do not carry any emotional meaning (e.g., "yes", "no", "I agree"). For the core emotion analysis task, we developed an AI model based on the “emotion_tr_bert” pretrained model, which is specifically designed for the Turkish language. This model was trained using a comprehensive dataset (“duygular.csv”) containing Turkish sentences and their corresponding emotion labels. Through this architecture, the emotional state of the text inputted by the user is classified in real time, and the analyzed emotion labels are stored in the database.
+Through these features, users can better understand their emotional patterns and increase self-awareness. Additionally, this module supplies data to other system components, contributing to more personalized recommendations.
 
-Besides the ‘daily mood’ the user's chats with the personal chatbot are also analyzed throughout the day via an NLP model to detect emotions and find their mood in real time. The model filters our low importance messages that don’t carry useful information (e.g. “yes”, “no”, “I agree”, etc.). The analyzed emotion labels are then outputted and stored.
-
-Negative moods send signals to the personal chatbot to adjust its tone to be more supportive and empathetic. Extreme or sudden negative emotions, possibly dangerous messages, etc. send a signal to the Trigger Detection Module along with the message so it can be analyzed there.
 
 
 # 9. Notification System
