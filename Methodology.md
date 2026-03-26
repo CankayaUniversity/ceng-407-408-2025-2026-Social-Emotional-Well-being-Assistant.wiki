@@ -1,4 +1,4 @@
-# Contents
+## Contents
 
 1. [Introduction](#introduction)
 2. [System Architecture Overview](#system-architecture-overview)
