@@ -33,7 +33,8 @@ Our system has a modular architecture that works with the goal of generating emp
 * Trigger Detection Module
 
 # 3. App Module
-The mobile application developed within this project serves as the main interaction layer between the user and the system. It is designed as a platform where users can express their emotional states, communicate with other users, and benefit from system-generated recommendations. During the development process, Flutter was used to ensure platform independence and to reach a wider range of users. Android Studio was preferred as the development environment.
+The mobile application developed within this project serves as the main interaction layer between the user and the system. It is designed as a platform where users can express their emotional states, communicate with other users, and benefit from system-generated recommendations. During the development process, Flutter was used to ensure platform independence and to reach a wider range of users. Android Studio was preferred as the development environment.This approach allows the application to be accessible and functional across different devices. Within the application, users can engage in one-on-one conversations with the personal chatbot, interact with other users through the community chat, conduct private (one-to-one) conversations and record their daily moods using the mood calendar. The application operates in integration with a backend system. The backend service is hosted on the Railway platform through PostgreSQL. 
+
 
 # 4. Personal Chatbot
 
