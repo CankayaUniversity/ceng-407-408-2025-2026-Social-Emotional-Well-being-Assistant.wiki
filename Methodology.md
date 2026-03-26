@@ -20,6 +20,7 @@ Our project presents a Social and Emotional Well-being Assistant designed to sup
 
 # 2. System Architecture Overview
 Our system has a modular architecture that works with the goal of generating empathetic responses and other recommendations by processing natural language input (messages) received from the user. The system consists of eight main modules:
+*App Module
 * Personal Chatbot
 * Community Chat
 * Private Chat
