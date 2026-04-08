@@ -1,8 +1,69 @@
-## 7. Challenges & Solutions
+# Contents
+* [1. Introduction](#1-introduction)
+* [2. Experimental Setup](#2-experimental-setup)
+* [3. Experiment 1: Emotion Detection & Classification](#3-experiment-1-emotion-detection-&-classification)
+* [4. Experiment 2: Recommendation System](#4-experiment-2-recommendation-system)
+* [5. Experiment 3: AI Chat Integration](#5-experiment-3-ai-chat-integration)
+* [6. Experiment 4: Community Chatroom Functionality](#6-experiment-4-community-chatroom-functionality)
+* [7. Challenges & Solutions](#7-challenges-&-solutions)
+* [8. Conclusions & Future Work](#8-conclusions-&-future-work)
+
+# 2. Experimental Setup
+Our system architecture consists of a Flutter UI frontend connected to four main backend services: an NLP service for emotion detection, a Flask recommendation API, Google’s Gemini AI service and a community backend via [Socket.io](http://socket.io/) for real-time chatrooms. It also uses two primary datasets: a movies dataset which contains approximately 10000 enriched records with fields for movieId, title, year, genres, rating_count and rating_mean; a books dataset which contains records over 50000 with fields for title, year, authors, categories, publisher, publishedDate, description, rating_count and rating_mean.
+
+# 6. Experiment 4: Community Chatroom Functionality
+The objective of this experiment is to test whether the community chatroom features are implemented correctly using [Socket.io](http://socket.io/).
+
+We tested the system across three main scenarios: single room with a single user to verify basic message delivery, single room with multiple users to ensure messages are delivered to all participants and multiple rooms to validate message isolation between different rooms. 
+
+Test Case: Single room with multiple users
+```
+Room A: deprem
+Total Messages: 20
+Total Simulated Users: 3
+
+Room A:
+AnonimKaplan: “Bugün deprem oldu. İyi misiniz?”
+Gerçeklik: “Biraz korkuyorum.”
+wow: “Biz iyiyiz.”
+[...17 mesaj]
+
+Average Latency for Room A: 18-22 ms
+```
+
+Test Case: Multiple rooms
+```
+Room A: ders stresi
+Room B: zorbalık
+Total Messages: 80
+Total Simulated Users: 5
+
+Room A:
+AnonimKedi: “Merhaba, ne yapıyorsunuz?”
+UykuluDünya: “Baldur’s Gate 3’ü bitirdim şimdi.”
+sosyolog: “Kitap okuyorum.”
+[...42 mesaj]
+
+Average Latency for Room A: 17-20 ms
+
+Room B:
+karaPrens: “Bugün nasıldı?”
+Hayalperest: “Kötü bir gün geçiriyorum…”
+[... 33 mesaj]
+
+Average Latency for Room B: 19-23 ms
+ 
+Cross-Room Isolation Test:
+* Messages from Room A appearing in Room B: 0
+* Messages from Room B appearing in Room A: 0
+Isolation Verification: PASS
+```
+
+# 7. Challenges & Solutions
 
 During the development and integration of the Social-Emotional Well-being Assistant, several technical and design-related challenges were encountered. Since the system consists of multiple interconnected modules such as the mobile application, mood tracking infrastructure, emotion analysis, chatbot integration, and communication systems, ensuring stable interaction between these components required iterative problem solving.
 
-### Challenge 1: Integration of Multiple Independent Modules
+## Challenge 1: Integration of Multiple Independent Modules
 
 **Problem:**  
 The project includes multiple independent modules such as the personal chatbot, mood calendar, emotion analysis, and chat-based communication systems. Integrating these modules into a single mobile application created complexity in data flow and system coordination.
@@ -16,7 +77,7 @@ A centralized Flutter-based application structure was used, and all components w
 **Result:**  
 The system became more modular, scalable, and easier to maintain. Integration between modules was successfully achieved without tightly coupling the components.
 
-### Challenge 2: Emotion Detection in Turkish Text
+## Challenge 2: Emotion Detection in Turkish Text
 
 **Problem:**  
 Accurately detecting emotions from user-generated Turkish text was challenging due to ambiguity, short inputs, and contextual variations. Additionally, most pretrained models are not fully optimized for Turkish emotional understanding.
@@ -30,7 +91,7 @@ The system utilizes the pretrained emotion_tr_bert model supported by a Turkish 
 **Result:**  
 Emotion detection became more reliable and context-aware, improving both mood tracking and personalized system responses.
 
-### Challenge 3: Mood Data Structuring and Visualization
+## Challenge 3: Mood Data Structuring and Visualization
 
 **Problem:**  
 Transforming subjective daily mood inputs into meaningful and analyzable data was difficult due to inconsistent user input patterns and varying emotional intensity.
@@ -44,7 +105,7 @@ A structured mood calendar system was implemented, allowing users to input mood,
 **Result:**  
 Users are able to track emotional patterns over time more clearly, increasing self-awareness and improving the usefulness of the system.
 
-### Challenge 4: Backend Communication and Data Consistency
+## Challenge 4: Backend Communication and Data Consistency
 
 **Problem:**  
 The system relies on backend communication for storing and retrieving user data. Inconsistent API structures or deployment issues could disrupt application functionality.
@@ -58,7 +119,7 @@ Backend services were deployed on Railway with PostgreSQL integration. The appli
 **Result:**  
 Data flow between frontend and backend became more stable, improving reliability across all modules.
 
-### Challenge 5: User Experience in a Sensitive Domain
+## Challenge 5: User Experience in a Sensitive Domain
 
 **Problem:**  
 Designing an emotionally supportive system without overwhelming or intruding on the user experience was a key challenge.
