@@ -11,6 +11,59 @@
 # 2. Experimental Setup
 Our system architecture consists of a Flutter UI frontend connected to four main backend services: an NLP service for emotion detection, a Flask recommendation API, Google’s Gemini AI service and a community backend via [Socket.io](http://socket.io/) for real-time chatrooms. It also uses two primary datasets: a movies dataset which contains approximately 10000 enriched records with fields for movieId, title, year, genres, rating_count and rating_mean; a books dataset which contains records over 50000 with fields for title, year, authors, categories, publisher, publishedDate, description, rating_count and rating_mean.
 
+# 4. Experiment 2: Recommendation System
+The objective of this experiment is to check whether the book or movie recommendations are correctly evaluated and generated based on detected emotions and user’s favorites. The recommendation algorithm uses emotion-to-genre-weight mappings. In these mappings, each emotion has associated weights for each genre or category. The system also adds bonuses depending on the user's favorite movies or books. Our scoring formula is: total_weight * (1 + rating_mean / 5.0) * rating_count_factor.
+
+We tested the system across two main scenarios: user with no favorites data to establish baseline recommendations and user with favorites data to verify that the preferences are properly integrated.
+
+Test Case: Sample recommendations for Joy Emotion (Movies): 
+```
+Movie Favorites Data:
+{
+  "user_favorite_movies": [
+    "Now and Then (1995)",
+    "War of the Worlds (2005)",
+    "Sabrina (1995)",
+    "Persuasion (1995)"
+  ]
+}
+
+Recommendations (without Movie Favorites Data):
+1. Enchanted (2007) (Score: 9.50)
+2. Tangled (2010) (Score: 8.38)
+3. Frozen (2013) (Score: 8.32)
+
+Recommendations (with Movie Favorites Data):
+1. Enchanted (2007) (Score: 12.04)
+2. Mulan (1998) (Score: 11.35)
+3. Shrek (2001) (Score: 10.86)
+```
+Test Case: Sample recommendations for Curiosity Emotion (Book)
+```
+Book Favorites Data:
+{
+  "user_favorite_books": [
+    "A Walk in the Woods: a Play in Two Acts",
+    "The Oxford Handbook of Free Will (Oxford Handbooks)",
+    "Eyewitness Travel Guide to Europe",
+    "Tess and the Highlander",
+    "A Dose of Sanity: Mind, Medicine, and Misdiagnosis",
+    "Building the timber frame house: The revival of a forgotten craft",
+    "Harry Potter & the Prisoner of Azkaban"
+  ]
+}
+
+Recommendations (without Book Favorites Data):
+1. The Princess Bride (Score: 1.71)
+2. The Hitchhiker's Guide to the Galaxy (Score: 1.70)
+3. It's Not About the Bike: My Journey Back to Life (Score: 1.57)
+
+Recommendations (with Book Favorites Data):
+1. The Princess Bride (Score: 1.71)
+2. The Hitchhiker's Guide to the Galaxy (Score: 1.70)
+3. Zen and the Art of Motorcycle Maintenance (Score: 1.62)
+```
+
 # 6. Experiment 4: Community Chatroom Functionality
 The objective of this experiment is to test whether the community chatroom features are implemented correctly using [Socket.io](http://socket.io/).
 
