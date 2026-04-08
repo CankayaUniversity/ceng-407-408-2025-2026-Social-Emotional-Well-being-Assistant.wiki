@@ -5,7 +5,7 @@
 * [4. Experiment 2: Recommendation System](#4-experiment-2-recommendation-system)
 * [5. Experiment 3: AI Chat Integration](#5-experiment-3-ai-chat-integration)
 * [6. Experiment 4: Community Chatroom Functionality](#6-experiment-4-community-chatroom-functionality)
-* [7. Challenges & Solutions](#7-challenges-&-solutions)
+* [7. Challenges & Solutions](#7-challenges--solutions)
 * [8. Conclusions & Future Work](#8-conclusions-&-future-work)
 
 # 2. Experimental Setup
