@@ -189,44 +189,44 @@ The system provides a supportive experience while maintaining user trust, privac
 # 8. Conclusions & Future Work
 
 **Key Findings Summary**
-	1.	A modular architecture allows integration of multiple emotional support features within a single system.
-	2.	Mood tracking and emotion analysis significantly improve user self-awareness.
-	3.	Turkish-specific emotion detection enhances the accuracy of emotional understanding.
-	4.	Backend-supported data synchronization increases system stability and scalability.
-	5.	User-centered design is critical for emotional well-being applications.
+* A modular architecture allows integration of multiple emotional support features within a single system.
+* Mood tracking and emotion analysis significantly improve user self-awareness.
+* Turkish-specific emotion detection enhances the accuracy of emotional understanding.
+* Backend-supported data synchronization increases system stability and scalability.
+* User-centered design is critical for emotional well-being applications.
 
 ## Overall Conclusion
 The Social-Emotional Well-being Assistant demonstrates that emotional support systems can be effectively implemented using a modular and integrated architecture. By combining mood tracking, emotion analysis, chatbot interaction, and communication features within a mobile application, the system provides meaningful support for users’ daily well-being.
 Although some components are still in the prototype or early integration stage, the overall system successfully illustrates the feasibility and potential impact of such a platform.
 
 **System Strengths**
-	•	Modular and extensible system architecture
-	•	Integration of both user-reported and AI-analyzed emotional data
-	•	Centralized and accessible mobile application
-	•	Privacy-aware and consent-based system design
-	•	Multi-module interaction for personalized support
+* Modular and extensible system architecture
+* Integration of both user-reported and AI-analyzed emotional data
+* Centralized and accessible mobile application
+* Privacy-aware and consent-based system design
+* Multi-module interaction for personalized support
 
 **Areas for Improvement**
-	•	Improve emotion detection accuracy for complex and mixed emotions
-	•	Perform more extensive real-user testing
-	•	Enhance cross-module synchronization
-	•	Improve UI feedback and visualization
-	•	Optimize deployment and system performance
+* Improve emotion detection accuracy for complex and mixed emotions
+* Perform more extensive real-user testing
+* Enhance cross-module synchronization
+* Improve UI feedback and visualization
+* Optimize deployment and system performance
 
-## Future Work:
+## Future Work
 
 **Short-Term**
-	•	Improve emotion detection with more Turkish data
-	•	Refine UI/UX and user feedback mechanisms
-	•	Strengthen integration stability between modules
+* Improve emotion detection with more Turkish data
+* Refine UI/UX and user feedback mechanisms
+* Strengthen integration stability between modules
 
 **Medium-Term**
-	•	Develop more advanced personalization based on user behavior
-	•	Improve recommendation accuracy using long-term mood patterns
-	•	Enhance notification system with context-aware logic
+* Develop more advanced personalization based on user behavior
+* Improve recommendation accuracy using long-term mood patterns
+* Enhance notification system with context-aware logic
 
 **Long-Term**
-	•	Introduce multi-modal emotion detection (e.g., voice, behavior)
-	•	Develop advanced trigger prediction systems
-	•	Conduct large-scale user testing and evaluation
-	•	Collaborate with domain experts for psychological validation
+* Introduce multi-modal emotion detection (e.g., voice, behavior)
+* Develop advanced trigger prediction systems
+* Conduct large-scale user testing and evaluation
+* Collaborate with domain experts for psychological validation
