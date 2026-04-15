@@ -8,6 +8,9 @@
 * [7. Challenges & Solutions](#7-challenges--solutions)
 * [8. Conclusions & Future Work](#8-conclusions-&-future-work)
 
+# 1. Introduction
+This report presents the experimental evaluation and results of the Social-Emotional Well-being Assistant, a mobile platform designed to support mental health through AI and data analysis. To validate the system's effectiveness and technical viability, a series of experiments were conducted on its core modules: NLP-based Turkish emotion detection, personalized content recommendations, AI chatbot integration, and real-time community chatrooms. The primary objective of these tests is to assess the accuracy of the underlying algorithms and the overall reliability of the modular architecture. By analyzing these performance metrics and addressing the integration challenges encountered, this document demonstrates the system's capabilities and outlines potential areas for future optimization.
+
 # 2. Experimental Setup
 Our system architecture consists of a Flutter UI frontend connected to four main backend services: an NLP service for emotion detection, a Flask recommendation API, Google’s Gemini AI service and a community backend via [Socket.io](http://socket.io/) for real-time chatrooms. It also uses two primary datasets: a movies dataset which contains approximately 10000 enriched records with fields for movieId, title, year, genres, rating_count and rating_mean; a books dataset which contains records over 50000 with fields for title, year, authors, categories, publisher, publishedDate, description, rating_count and rating_mean.
 
