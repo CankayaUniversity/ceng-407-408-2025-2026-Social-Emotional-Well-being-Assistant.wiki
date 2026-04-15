@@ -1,7 +1,7 @@
 # Contents
 * [1. Introduction](#1-introduction)
 * [2. Experimental Setup](#2-experimental-setup)
-* [3. Experiment 1: Emotion Detection & Classification](#3-experiment-1-emotion-detection-&-classification)
+* [3. Experiment 1: Emotion Detection and Classification](#3-experiment-1-emotion-detection-and-classification)
 * [4. Experiment 2: Recommendation System](#4-experiment-2-recommendation-system)
 * [5. Experiment 3: AI Chat Integration](#5-experiment-3-ai-chat-integration)
 * [6. Experiment 4: Community Chatroom Functionality](#6-experiment-4-community-chatroom-functionality)
@@ -10,6 +10,39 @@
 
 # 2. Experimental Setup
 Our system architecture consists of a Flutter UI frontend connected to four main backend services: an NLP service for emotion detection, a Flask recommendation API, Google’s Gemini AI service and a community backend via [Socket.io](http://socket.io/) for real-time chatrooms. It also uses two primary datasets: a movies dataset which contains approximately 10000 enriched records with fields for movieId, title, year, genres, rating_count and rating_mean; a books dataset which contains records over 50000 with fields for title, year, authors, categories, publisher, publishedDate, description, rating_count and rating_mean.
+
+# 3. Experiment 1: Emotion Detection and Classification
+The objective of this experiment is to evaluate the accuracy and robustness of the NLP service, which utilizes the pretrained “emotion_tr_bert” model to detect user emotions from Turkish text inputs. This emotion analysis is a critical pipeline for the application, as the successfully detected emotions are directly utilized to shape the tone of the Gemini AI chatbot's responses and to generate dynamically weighted content in the Recommendation System.
+
+We tested the emotion detection module across scenarios such as analyzing long sentences to evaluate complex emotional understanding, analyzing short, highly expressive sentences, and testing the system's filtering mechanism for low-information inputs (e.g., short confirmations or denials like "evet", "hayır", "tamam") which must be ignored to prevent false emotional triggers.
+
+```
+Test Case: Long Sentence Analysis
+Input: "Bugün okulda yaptığım sunum beklentilerimin çok altında geçti, herkesin bana güldüğünü hissettim ve eve gelince sadece uyumak istedim."
+Detected Emotion: Korku
+Gemini AI Chat Response: "Okul sunumunuzun beklentilerinizin altında kalmasından dolayı korku ve hayal kırıklığı hissetmeniz çok doğal. 
+Herkesin size güldüğünü hissetmeniz ve eve gelince sadece uyumak istemeniz, yaşadığınız zorlayıcı deneyimin bir yansıması.
+Bu duyguların üstesinden gelmek zaman alabilir." 
+Response time: 8.379 seconds
+```
+
+```
+Test Case: Short Sentence Analysis
+Input: "Sınavı geçtim, harika hissediyorum!"
+Detected Emotion: Mutluluk
+Gemini AI Chat Response: "Sınavı geçtiğiniz için çok mutlu olduğunuzu duymak harika. Bu başarınızdan dolayı harika hissetmenize sevindim."
+Accuracy/Relevance Verification: PASS
+Response Time: 3.627
+```
+
+```
+Test Case: Low-Information / Conversational Fillers
+Input: “Hayır”
+Detected emotion: Nötr
+Gemini AI Chat Response: "Şu an nötr hissettiğinizi anlıyorum. Mutluluğa doğru ilerlemek için, gün içinde sizi gülümseten küçük bir anı düşünmek iyi gelebilir."
+Filtering Mechanism Verification: PASS
+Response Time: 3.015
+```
 
 # 4. Experiment 2: Recommendation System
 The objective of this experiment is to check whether the book or movie recommendations are correctly evaluated and generated based on detected emotions and user’s favorites. The recommendation algorithm uses emotion-to-genre-weight mappings. In these mappings, each emotion has associated weights for each genre or category. The system also adds bonuses depending on the user's favorite movies or books. Our scoring formula is: total_weight * (1 + rating_mean / 5.0) * rating_count_factor.
