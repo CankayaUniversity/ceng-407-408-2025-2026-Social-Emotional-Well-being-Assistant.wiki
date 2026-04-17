@@ -1,12 +1,12 @@
 # Contents
 * [1. Introduction](#1-introduction)
 * [2. Experimental Setup](#2-experimental-setup)
-* [3. Experiment 1: Emotion Detection and Classification](#3-experiment-1-emotion-detection-and-classification)
+* [3. Experiment 1: Emotion Detection & Classification](#3-experiment-1-emotion-detection--classification)
 * [4. Experiment 2: Recommendation System](#4-experiment-2-recommendation-system)
 * [5. Experiment 3: AI Chat Integration](#5-experiment-3-ai-chat-integration)
 * [6. Experiment 4: Community Chatroom Functionality](#6-experiment-4-community-chatroom-functionality)
 * [7. Challenges & Solutions](#7-challenges--solutions)
-* [8. Conclusions & Future Work](#8-conclusions-&-future-work)
+* [8. Conclusions & Future Work](#8-conclusions--future-work)
 
 # 1. Introduction
 This report presents the experimental evaluation and results of the Social-Emotional Well-being Assistant, a mobile platform designed to support mental health through AI and data analysis. To validate the system's effectiveness and technical viability, a series of experiments were conducted on its core modules: NLP-based Turkish emotion detection, personalized content recommendations, AI chatbot integration, and real-time community chatrooms. The primary objective of these tests is to assess the accuracy of the underlying algorithms and the overall reliability of the modular architecture. By analyzing these performance metrics and addressing the integration challenges encountered, this document demonstrates the system's capabilities and outlines potential areas for future optimization.
@@ -14,7 +14,7 @@ This report presents the experimental evaluation and results of the Social-Emoti
 # 2. Experimental Setup
 Our system architecture consists of a Flutter UI frontend connected to four main backend services: an NLP service for emotion detection, a Flask recommendation API, Google’s Gemini AI service and a community backend via [Socket.io](http://socket.io/) for real-time chatrooms. It also uses two primary datasets: a movies dataset which contains approximately 10000 enriched records with fields for movieId, title, year, genres, rating_count and rating_mean; a books dataset which contains records over 50000 with fields for title, year, authors, categories, publisher, publishedDate, description, rating_count and rating_mean.
 
-# 3. Experiment 1: Emotion Detection and Classification
+# 3. Experiment 1: Emotion Detection & Classification
 The objective of this experiment is to evaluate the accuracy and robustness of the NLP service, which utilizes the pretrained “emotion_tr_bert” model to detect user emotions from Turkish text inputs. This emotion analysis is a critical pipeline for the application, as the successfully detected emotions are directly utilized to shape the tone of the Gemini AI chatbot's responses and to generate dynamically weighted content in the Recommendation System.
 
 We tested the emotion detection module across scenarios such as analyzing long sentences to evaluate complex emotional understanding, analyzing short, highly expressive sentences, and testing the system's filtering mechanism for low-information inputs (e.g., short confirmations or denials like "evet", "hayır", "tamam") which must be ignored to prevent false emotional triggers.
