@@ -31,3 +31,17 @@ The testing showed us that while the system works effectively for movie recommen
 
 
 Additionally, we are also thinking about enriching the recommendation options beyond just movies and books. The current system could be extended to include music playlists or podcasts and interactive activities. For example; during periods of anxiety, the system could recommend calming music playlists or meditation podcasts, while during happy emotional states, it could suggest up-beat songs or creative projects. This diversification would provide users with more varied options for emotional support and engagement.
+
+# 5. Community Chatroom Functionality
+
+
+We designed the community chatroom to have a room based structure. Initially the open rooms are provided to the user as a list with a search/filter feature to find specific ones. We also added the option of creating chatrooms in case a user cannot find a room for a certain topic. Rooms can be joined with anonymous names or real ones based on user preference, this feature supports privacy and allows users to feel more comfortable and safe while talking about possibly triggering topics. Specific rooms can be joined and left at any time. We used REST APIs for room/message history and Socket.IO for live chat.
+
+
+We decided to allow the user to simultaneously join many rooms so they can talk about any topic they want in the related rooms. Each room has its membership status (none, joined, left) this allows us to keep room behaviour in check despite app restarts, reconnects, etc. Persistence is implemented with SharedPreferences, we store it based on user id to prevent cross-account leakage on the same device.
+
+
+We tested many different scenarios for the community chatroom. We created rooms and tested joining/leaving them. The app successfully handled these situations and rooms were visible and joinable for all users. We tested persistence in the joined rooms, the app successfully stored the room joın states between restarts.  For the next test we used multiple clients and successfully sent/received messages live. The app was also able to successfully reconnect to the room after network interruption and pulled missed messages. We tested the notification feature and found that notifications for messages sent were only when reopening the app. During testing we also noticed that offline message syncing only happens in the room selection hub and not while in the rooms.
+
+
+A key limitation we found is that message notifications are not delivered in real time while the app is closed, and they only get sent after reopening, this reduces the immediacy of the apps chat system. Although room creation, join/leave, persistence, live messaging, and reconnection worked well, the notification flow needs to be improved. As a next step, we plan to add working real-time background notifications to improve awareness of missed activity. The limitation of offline messages not updating while in the room is another limitation. We plan to fix this by refining our refresh logic to ensure messages are synced while on any screen.
