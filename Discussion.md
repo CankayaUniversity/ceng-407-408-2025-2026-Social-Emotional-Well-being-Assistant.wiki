@@ -63,3 +63,15 @@ We tested many different scenarios for the community chatroom. We created rooms 
 
 
 A key limitation we found is that message notifications are not delivered in real time while the app is closed, and they only get sent after reopening, this reduces the immediacy of the apps chat system. Although room creation, join/leave, persistence, live messaging, and reconnection worked well, the notification flow needs to be improved. As a next step, we plan to add working real-time background notifications to improve awareness of missed activity. The limitation of offline messages not updating while in the room is another limitation. We plan to fix this by refining our refresh logic to ensure messages are synced while on any screen.
+
+
+# 6. Conclusion
+
+
+In this project, we developed a Social-Emotional Well-being Assistant that integrates multiple technologies to provide users with emotional support through a unified platform. The system combines emotion detection, personalized recommendation generation, AI-based conversational support, and community interaction to address different aspects of user well-being.
+
+
+The results demonstrate that the system is capable of generating meaningful recommendations, particularly in the context of movie suggestions, where personalization significantly improves the quality of outputs. While book recommendations showed less variation, this highlighted areas for improvement, particularly in refining emotion-to-genre mappings and enhancing the underlying emotion analysis process. These observations provide valuable insights for future development.From a system design perspective, the modular architecture proved effective in integrating multiple independent components while maintaining flexibility. The use of API-based communication allowed different modules to interact seamlessly without tight coupling, which is critical for scalability and future extensions. For future work, several improvements can be considered. Enhancing the emotion detection accuracy, expanding recommendation categories (such as music, podcasts, and activities), and improving personalization strategies would further increase the system’s effectiveness. Additionally, strengthening community interaction features and real-time communication capabilities could improve user engagement and support.
+
+
+In conclusion, the project successfully demonstrates how combining emotion-aware technologies with interactive systems can create a meaningful tool for supporting users’ emotional well-being. With further refinement and expansion, the system has the potential to become a more comprehensive and impactful digital assistant.
