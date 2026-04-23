@@ -16,6 +16,19 @@ One of the key design principles of the system is modularity. Each component, in
 Overall, the Social-Emotional Well-being Assistant aims to bridge the gap between emotional awareness and actionable support by providing users with personalized, accessible, and interactive tools that enhance their overall well-being.
 
 
+# 2. Emotion Detection & Classification
+
+
+We built the Emotion Detection and Classification module so that it helps to track, analyze, and show the user's emotional states using both manual inputs and live tracking. For manual tracking, we allow users to log their mood at the end of each day, choose how strong the feeling is, add tags, and write short notes. We store this data in our database and show it on a color-coded Mood Calendar. Through this feature, we help users look at their past records and see how their feelings change over time. In the end, this helps users understand their own emotions better.
+
+
+For live tracking, we created a Natural Language Processing system that reads the user's chat messages. We used the "emotion_tr_bert" model, which is made for the Turkish language. We trained it using a large dataset ("duygular.csv") full of Turkish sentences and their emotion tags. We store the detected emotions in the database and use them to change the tone of the AI chatbot's answers. We also use these emotions to update the mapping scores in the Recommendation System module.
+
+
+Even though our module successfully finds basic emotions and works well with the AI chat and recommendation parts, we faced some problems during development and training. The hardest part was finding a comprehensive and useful Turkish dataset for emotion detection. Because most of the high-quality datasets are in English, it was challenging for us to find enough Turkish data that shows deep and complex feelings. Since we did not have enough native training data, the model sometimes has a hard time understanding very complex feelings in the AI chat.
+
+
+To address this issue and enhance the overall accuracy of the emotion detection functionality, our primary proposed solution for future work involves significantly improving and expanding our current dataset. We plan to collect a wider variety of chat data and update our current emotion tags to cover more specific human feelings. By adding different Turkish sentence structures and daily spoken language to the dataset, we aim to train a more robust model. This will ensure that the detected emotions passed to the AI chat integration and the Recommendation System are as accurate as possible, ultimately providing higher quality and more personalized support to the user.
 
 
 # 3. Recommendation System
