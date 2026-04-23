@@ -11,6 +11,7 @@ This project is a mobile assistant application which aims to support the user's 
 * [Methodology](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-Social-Emotional-Well-being-Assistant/wiki/Methodology)
 * [Ceng 407 Project Report](https://github.com/user-attachments/files/24386005/Ceng.407.Project.Report.pdf)
 * [Experiments & Results](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-Social-Emotional-Well-being-Assistant/wiki/Experiments-&-Results)
+* [Discussion](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-Social-Emotional-Well-being-Assistant/wiki/Discussion)
 
 
 ### Advisor
