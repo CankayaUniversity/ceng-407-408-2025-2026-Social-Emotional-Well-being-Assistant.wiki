@@ -32,6 +32,24 @@ The testing showed us that while the system works effectively for movie recommen
 
 Additionally, we are also thinking about enriching the recommendation options beyond just movies and books. The current system could be extended to include music playlists or podcasts and interactive activities. For example; during periods of anxiety, the system could recommend calming music playlists or meditation podcasts, while during happy emotional states, it could suggest up-beat songs or creative projects. This diversification would provide users with more varied options for emotional support and engagement.
 
+
+# 4. AI Chat Integration
+
+
+We designed AI integration to be more than just a simple chat interface. It includes emotional awareness, context understanding, and safety features. The system uses a hybrid structure that combines a generative AI model with rule-based components. We used the Gemini 2.5 Flash model and defined its role as a “supportive well-being assistant.” The model is guided to respond in an empathetic and calm way, avoid making medical diagnoses, and suggest professional help when needed.
+
+
+The system does not only focus on the user’s current message but also considers recent emotional information to keep the conversation meaningful. User messages are analyzed in the background via the emotion detection model we have trained to detect the main emotion, and this data is sent to the AI. This helps the AI give responses that match the user’s mood and makes the interaction more personalized and consistent.
+
+
+The system also checks user messages to detect different risk levels: low, medium, and high. If a high-risk situation is detected, the system provides safety guidance and asks for confirmation to contact a trusted person defined by the user. This makes the system not only supportive but also protective.
+
+
+We tested the AI chat integration under different scenarios to evaluate response quality and system behavior. In our tests, the AI was able to generate correct, meaningful, and context-aware responses.The connection between emotion analysis and AI responses worked consistently, and the system was able to maintain conversation flow.
+However, during longer usage, we encountered a limitation with the Gemini cloud model. After a certain point, the system stopped receiving responses due to token limitations, which affected the continuity of the chat. To address this issue, we are considering using a local model as an alternative solution to reduce dependency on external services.
+We also observed that the risk detection system is not always sufficient. In some cases, the analyzed risk levels from user messages are not accurate enough, and certain risky patterns may not be detected properly. As a next step, we plan to improve the trigger detection algorithm to make it more reliable and sensitive.
+
+
 # 5. Community Chatroom Functionality
 
 
